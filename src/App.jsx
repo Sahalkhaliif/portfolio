@@ -3,6 +3,11 @@ import './App.css'
 import profileImage from './assets/profile.jpg'
 import certificate1 from './assets/certificates/certificate-1.png'
 import certificate2 from './assets/certificates/certificate-2.png'
+import certificate3 from './assets/certificates/certificate-3.jpg'
+import certificate4 from './assets/certificates/certificate-4.jpg'
+import certificate5 from './assets/certificates/certificate-5.jpg'
+import photo1 from './assets/photos/photo-1.jpg'
+import photo2 from './assets/photos/photo-2.jpg'
 
 function App() {
   const [formData, setFormData] = useState({
@@ -73,6 +78,7 @@ function App() {
             <a href="#about">About</a>
             <a href="#projects">Projects</a>
             <a href="#certificates">Certificates</a>
+            <a href="#photos">Photos</a>
             <a href="#contact">Contact</a>
           </div>
         </nav>
@@ -196,6 +202,48 @@ function App() {
             <span>Certificate 2</span>
           </a>
 
+          <a
+            className="certificate-card"
+            href={certificate3}
+            target="_blank"
+            rel="noreferrer"
+          >
+            <img src={certificate3} alt="Certificate 3" />
+            <span>Certificate 3</span>
+          </a>
+
+          <a
+            className="certificate-card"
+            href={certificate4}
+            target="_blank"
+            rel="noreferrer"
+          >
+            <img src={certificate4} alt="Certificate 4" />
+            <span>Certificate 4</span>
+          </a>
+
+          <a
+            className="certificate-card"
+            href={certificate5}
+            target="_blank"
+            rel="noreferrer"
+          >
+            <img src={certificate5} alt="Certificate 5" />
+            <span>Certificate 5</span>
+          </a>
+        </div>
+      </section>
+
+      <section id="photos">
+        <h2>Photos</h2>
+
+        <div className="photos-grid">
+          <a href={photo1} target="_blank" rel="noreferrer">
+            <img src={photo1} alt="Photo 1" />
+          </a>
+          <a href={photo2} target="_blank" rel="noreferrer">
+            <img src={photo2} alt="Photo 2" />
+          </a>
         </div>
       </section>
 
