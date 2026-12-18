@@ -3,7 +3,6 @@ import './App.css'
 import profileImage from './assets/profile.jpg'
 import certificate1 from './assets/certificates/certificate-1.png'
 import certificate2 from './assets/certificates/certificate-2.png'
-import certificate3 from './assets/certificates/certificate-3.png'
 
 function App() {
   const [formData, setFormData] = useState({
@@ -197,15 +196,6 @@ function App() {
             <span>Certificate 2</span>
           </a>
 
-          <a
-            className="certificate-card"
-            href={certificate3}
-            target="_blank"
-            rel="noreferrer"
-          >
-            <img src={certificate3} alt="Certificate 3" />
-            <span>Certificate 3</span>
-          </a>
         </div>
       </section>
 
