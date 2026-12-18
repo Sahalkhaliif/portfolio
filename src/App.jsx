@@ -5,9 +5,9 @@ import certificate1 from './assets/certificates/certificate-1.png'
 import certificate2 from './assets/certificates/certificate-2.png'
 import certificate3 from './assets/certificates/certificate-3.jpg'
 import certificate4 from './assets/certificates/certificate-4.jpg'
-import certificate5 from './assets/certificates/certificate-5.jpg'
 import photo1 from './assets/photos/photo-1.jpg'
 import photo2 from './assets/photos/photo-2.jpg'
+import photo3 from './assets/photos/photo-3.jpg'
 
 function App() {
   const [formData, setFormData] = useState({
@@ -221,16 +221,6 @@ function App() {
             <img src={certificate4} alt="Certificate 4" />
             <span>Certificate 4</span>
           </a>
-
-          <a
-            className="certificate-card"
-            href={certificate5}
-            target="_blank"
-            rel="noreferrer"
-          >
-            <img src={certificate5} alt="Certificate 5" />
-            <span>Certificate 5</span>
-          </a>
         </div>
       </section>
 
@@ -243,6 +233,9 @@ function App() {
           </a>
           <a href={photo2} target="_blank" rel="noreferrer">
             <img src={photo2} alt="Photo 2" />
+          </a>
+          <a href={photo3} target="_blank" rel="noreferrer">
+            <img src={photo3} alt="Photo 3" />
           </a>
         </div>
       </section>
