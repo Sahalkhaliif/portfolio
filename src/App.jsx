@@ -9,6 +9,8 @@ import photo1 from './assets/photos/photo-1.jpg'
 import photo2 from './assets/photos/photo-2.jpg'
 import photo3 from './assets/photos/photo-3.jpg'
 
+const courseraUrl = 'https://www.coursera.org/user/168394715'
+
 function App() {
   const [formData, setFormData] = useState({
     name: '',
@@ -182,45 +184,27 @@ function App() {
         <h2>Certificates</h2>
 
         <div className="certificates-grid">
-          <a
-            className="certificate-card"
-            href={certificate1}
-            target="_blank"
-            rel="noreferrer"
-          >
-            <img src={certificate1} alt="Certificate 1" />
-            <span>Certificate 1</span>
-          </a>
-
-          <a
-            className="certificate-card"
-            href={certificate2}
-            target="_blank"
-            rel="noreferrer"
-          >
-            <img src={certificate2} alt="Certificate 2" />
-            <span>Certificate 2</span>
-          </a>
-
-          <a
-            className="certificate-card"
-            href={certificate3}
-            target="_blank"
-            rel="noreferrer"
-          >
-            <img src={certificate3} alt="Certificate 3" />
-            <span>Certificate 3</span>
-          </a>
-
-          <a
-            className="certificate-card"
-            href={certificate4}
-            target="_blank"
-            rel="noreferrer"
-          >
-            <img src={certificate4} alt="Certificate 4" />
-            <span>Certificate 4</span>
-          </a>
+          {[certificate1, certificate2, certificate3, certificate4].map(
+            (image, index) => (
+              <article className="certificate-card" key={index}>
+                <a href={image} target="_blank" rel="noreferrer">
+                  <img src={image} alt={`Certificate ${index + 1}`} />
+                </a>
+                <div className="certificate-body">
+                  <strong>Certificate {index + 1}</strong>
+                  <span>Coursera</span>
+                  <a
+                    className="certificate-link"
+                    href={courseraUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    View profile ↗
+                  </a>
+                </div>
+              </article>
+            )
+          )}
         </div>
       </section>
 
