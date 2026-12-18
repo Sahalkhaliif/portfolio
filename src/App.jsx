@@ -1,6 +1,9 @@
 import { useState, useEffect } from 'react'
 import './App.css'
-import profileImage from './assets/hero.png'
+import profileImage from './assets/profile.jpg'
+import certificate1 from './assets/certificates/certificate-1.png'
+import certificate2 from './assets/certificates/certificate-2.png'
+import certificate3 from './assets/certificates/certificate-3.png'
 
 function App() {
   const [formData, setFormData] = useState({
@@ -70,6 +73,7 @@ function App() {
             <a href="#home">Home</a>
             <a href="#about">About</a>
             <a href="#projects">Projects</a>
+            <a href="#certificates">Certificates</a>
             <a href="#contact">Contact</a>
           </div>
         </nav>
@@ -166,6 +170,42 @@ function App() {
               and backend technologies.
             </p>
           </div>
+        </div>
+      </section>
+
+      <section id="certificates">
+        <h2>Certificates</h2>
+
+        <div className="certificates-grid">
+          <a
+            className="certificate-card"
+            href={certificate1}
+            target="_blank"
+            rel="noreferrer"
+          >
+            <img src={certificate1} alt="Certificate 1" />
+            <span>Certificate 1</span>
+          </a>
+
+          <a
+            className="certificate-card"
+            href={certificate2}
+            target="_blank"
+            rel="noreferrer"
+          >
+            <img src={certificate2} alt="Certificate 2" />
+            <span>Certificate 2</span>
+          </a>
+
+          <a
+            className="certificate-card"
+            href={certificate3}
+            target="_blank"
+            rel="noreferrer"
+          >
+            <img src={certificate3} alt="Certificate 3" />
+            <span>Certificate 3</span>
+          </a>
         </div>
       </section>
 
