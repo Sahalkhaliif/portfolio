@@ -1,16 +1,36 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="dark">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Sahal Khaliif - Full Stack Developer. React projects, certificates and contact information."
+      content="Sahal Khaliif Mohamed — Junior Web Developer & Graphic Designer and Computer Science student based in Hargeisa, Somaliland. React, JavaScript, Node.js and design projects."
     />
-    <title>Sahal | Portfolio</title>
-    <script type="module" crossorigin src="/portfolio/assets/index-iZm8svjF.js"></script>
-    <link rel="stylesheet" crossorigin href="/portfolio/assets/index-CXeE_p6C.css">
+    <title>Sahal Khaliif Mohamed | Junior Web Developer & Graphic Designer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('theme')
+          if (theme === 'light') {
+            document.documentElement.classList.remove('dark')
+          } else {
+            document.documentElement.classList.add('dark')
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark')
+        }
+      })()
+    </script>
+    <script type="module" crossorigin src="/portfolio/assets/index-BB9bQXDf.js"></script>
+    <link rel="stylesheet" crossorigin href="/portfolio/assets/index-tNxld99l.css">
   </head>
   <body>
     <div id="root"></div>
